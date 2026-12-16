@@ -4,9 +4,9 @@
   <img src="kasane-dance.gif"
        width="250"
        alt="Kasane Teto dancing :)">
-  <img src="smart-teto.gif"
+  <img src="teto-pear.gif"
        width="250"
-       alt="Kasane Teto is smart now!">
+       alt="👀">
 </p>
 
 im Kasane Teto, a 31-year-old chimera currently learning Ruby, because Baguettes dont compile themselves :(
