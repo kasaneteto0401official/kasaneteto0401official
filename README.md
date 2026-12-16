@@ -3,10 +3,10 @@
 <p align="center">
   <img src="kasane-dance.gif"
        width="250"
-       alt="Kasane Teto dancing">
-  <img src="teto-raah.gif"
+       alt="Kasane Teto dancing :)">
+  <img src="smart-teto.gif"
        width="250"
-       alt="Kasane Teto RAAAAH">
+       alt="Kasane Teto is smart now!">
 </p>
 
 im Kasane Teto, a 31-year-old chimera currently learning Ruby, because Baguettes dont compile themselves :(
